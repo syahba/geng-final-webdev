@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planzee</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+</head>
+
+<body>
+  <div class="app-container">
+    <aside class="sidebar">
+      <img src="./logo.svg" alt="logo" class="logo">
+      <nav class="sidebar-menu">
+        <a href="#" class="menu-item active" data-view="dashboard-view">
+          <span class="icon">📊</span>
+          <span class="menu-text">Dashboard</span>
+        </a>
+        <a href="#" class="menu-item" data-view="tasks-view">
+          <span class="icon">✅</span>
+          <span class="menu-text">Tasks</span>
+        </a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="header">
+        <h1 id="page-title">Dashboard</h1>
+      </header>
+
+      <section id="dashboard-view" class="view active">
+        <div class="greeting">
+          <h2 class="heading">Good job, <span class="highlight">Mira!</span></h2>
+          <p class="subheading">You've achieved more than you did last week!</p>
+        </div>
+
+        <div class="dashboard-controls">
+          <select id="time-filter">
+            <option value="week">This Week</option>
+            <option value="month">This Month</option>
+          </select>
+        </div>
+
+        <div class="dashboard-grid-container">
+          <div class="charts-column">
+
+            <div class="top-charts-row">
+              <div class="card progress-card">
+                <h4>Completed Tasks Progress</h4>
+                <div class="progress-container">
+                  <canvas id="progressCircle"></canvas>
+                  <div class="progress-text">
+                    <span id="progress-percent">0%</span>
+                    <span class="label">completed</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card category-card">
+                <div class="category-header">
+                  <h4>Tasks by Category</h4>
+                </div>
+                <div class="category-content">
+                  <div class="chart-container">
+                    <canvas id="categoryPieChart"></canvas>
+                  </div>
+                  <div id="category-legend" class="chart-legend"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card trend-card">
+              <h4>Productivity Trend</h4>
+              <div class="chart-container trend-container">
+                <canvas id="productivityLineChart"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="calendar-column">
+            <div class="card calendar-card">
+              <div id="calendar-header-container"></div>
+              <div id="calendar-view"></div>
+            </div>
+            <div class="card upcoming-card">
+              <h4>Upcoming</h4>
+              <div id="upcoming-events-list"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="tasks-view" class="view hidden">
+        <div class="tasks-view-container">
+          <div class="greeting greet-task">
+            <h1 class="greet-heading">Hi, <span class="highlight">Mira!</span></h1>
+            <p class="subheading">Here are the tasks you need to get done~</p>
+          </div>
+          <div id="tasks-list"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

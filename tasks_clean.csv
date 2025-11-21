@@ -1,0 +1,651 @@
+Task ID,Task Name,Date,Category,Status
+1,Train ML Model,5/21/2025,Artificial Intelligence,Completed
+2,Solve Weekly Problem Set,12/13/2025,Mathematics Analysis,In Progress
+3,Watch Certification Videos,10/30/2025,Certification Prep,Completed
+4,Prepare Pitch Deck,4/22/2025,Competition,Completed
+5,Organize Study Desk,10/15/2025,Miscellaneous,Completed
+6,Take Mock Exam,4/23/2025,Certification Prep,Completed
+7,Prepare Lab Materials,3/23/2025,Lab Work,In Progress
+8,Coding Session with Team,3/21/2025,Group Project,Completed
+9,Team Brainstorming,2/17/2025,Group Project,Completed
+10,Coding Session with Team,11/6/2025,Group Project,Completed
+11,Submit Competition Entry,10/2/2025,Competition,Completed
+12,Finish Bootcamp Module,10/10/2025,Bootcamp Task,Completed
+13,Update Planner,10/23/2025,Miscellaneous,Completed
+14,Train ML Model,12/5/2025,Artificial Intelligence,Completed
+15,Prepare Lab Materials,4/30/2025,Lab Work,Not Started
+16,Join Live Bootcamp Session,8/21/2025,Bootcamp Task,In Progress
+17,Draft Project Outline,7/9/2025,Group Project,Completed
+18,Prepare Lab Materials,11/8/2025,Lab Work,In Progress
+19,Do Practice Test,3/25/2025,Certification Prep,Completed
+20,Conduct Experiment,12/17/2025,Lab Work,Completed
+21,Team Strategy Meeting,1/17/2025,Competition,Not Started
+22,Join Live Bootcamp Session,2/3/2025,Bootcamp Task,Completed
+23,Clear Email Inbox,6/11/2025,Miscellaneous,Completed
+24,Upload Project to GitHub,11/26/2025,Personal Project,Completed
+25,Conduct Experiment,5/7/2025,Lab Work,In Progress
+26,Review Study Guide,10/27/2025,Certification Prep,Completed
+27,Update Planner,7/5/2025,Miscellaneous,Completed
+28,Prepare for Math Quiz,9/10/2025,Mathematics Analysis,Completed
+29,Prepare Pitch Deck,3/20/2025,Competition,In Progress
+30,Complete Coding Challenge,2/2/2025,Bootcamp Task,Completed
+31,Update Planner,9/28/2025,Miscellaneous,Completed
+32,Watch Certification Videos,12/15/2025,Certification Prep,In Progress
+33,Review Study Guide,11/25/2025,Certification Prep,Completed
+34,Analyze Lab Results,3/22/2025,Lab Work,Completed
+35,Conduct Experiment,9/17/2025,Lab Work,Not Started
+36,Conduct Experiment,3/20/2025,Lab Work,Completed
+37,Prepare for Math Quiz,9/29/2025,Mathematics Analysis,Not Started
+38,Update Planner,9/8/2025,Miscellaneous,Completed
+39,Coding Session with Team,5/3/2025,Group Project,Completed
+40,Organize Study Desk,2/13/2025,Miscellaneous,In Progress
+41,Research AI Paper,3/6/2025,Artificial Intelligence,Completed
+42,Design UI Mockups,5/16/2025,Personal Project,In Progress
+43,Update Planner,4/19/2025,Miscellaneous,Not Started
+44,Review Lecture Slides,7/24/2025,Lecture Assignment,Overdue
+45,Create Project Timeline,9/22/2025,Group Project,Completed
+46,Complete Weekly Homework,2/2/2025,Lecture Assignment,Completed
+47,Clear Email Inbox,4/28/2025,Miscellaneous,In Progress
+48,Prepare Pitch Deck,12/29/2025,Competition,In Progress
+49,Write Assignment Report,1/17/2025,Lecture Assignment,Not Started
+50,Research AI Paper,5/2/2025,Artificial Intelligence,Completed
+51,Design UI Mockups,10/4/2025,Personal Project,Completed
+52,Clear Email Inbox,8/31/2025,Miscellaneous,Completed
+53,Upload Project to GitHub,4/8/2025,Personal Project,Completed
+54,Join Live Bootcamp Session,8/5/2025,Bootcamp Task,Completed
+55,Prepare Pitch Deck,2/1/2025,Competition,Completed
+56,Team Brainstorming,5/8/2025,Group Project,Completed
+57,Take Mock Exam,3/13/2025,Certification Prep,Completed
+58,Analyze Lab Results,5/8/2025,Lab Work,Not Started
+59,Build Neural Network,10/9/2025,Artificial Intelligence,Completed
+60,Watch Certification Videos,2/17/2025,Certification Prep,Not Started
+61,Complete Weekly Homework,7/28/2025,Lecture Assignment,In Progress
+62,Submit Reading Reflection,1/31/2025,Lecture Assignment,Completed
+63,Submit Competition Entry,5/16/2025,Competition,Not Started
+64,Refactor Project Code,8/5/2025,Personal Project,In Progress
+65,Take Mock Exam,3/21/2025,Certification Prep,Completed
+66,Write Assignment Report,10/24/2025,Lecture Assignment,In Progress
+67,Finalize Prototype,1/30/2025,Competition,Completed
+68,Design UI Mockups,1/30/2025,Personal Project,Canceled
+69,Clean Dataset,2/5/2025,Artificial Intelligence,In Progress
+70,Submit Reading Reflection,3/3/2025,Lecture Assignment,Canceled
+71,Organize Study Desk,10/24/2025,Miscellaneous,In Progress
+72,Organize Study Desk,8/3/2025,Miscellaneous,In Progress
+73,Clear Email Inbox,6/11/2025,Miscellaneous,Not Started
+74,Review Lecture Slides,5/3/2025,Lecture Assignment,Completed
+75,Attend Math Consultation,8/23/2025,Mathematics Analysis,Completed
+76,Train ML Model,8/23/2025,Artificial Intelligence,In Progress
+77,Organize Study Desk,2/7/2025,Miscellaneous,In Progress
+78,Review Study Guide,3/9/2025,Certification Prep,Not Started
+79,Clean Dataset,7/9/2025,Artificial Intelligence,Completed
+80,Refactor Project Code,11/10/2025,Personal Project,Overdue
+81,Watch Certification Videos,12/8/2025,Certification Prep,Not Started
+82,Prepare Lab Materials,3/10/2025,Lab Work,Completed
+83,Research AI Paper,3/21/2025,Artificial Intelligence,Completed
+84,Organize Study Desk,6/25/2025,Miscellaneous,Completed
+85,Analyze Lab Results,5/9/2025,Lab Work,Not Started
+86,Prepare Pitch Deck,11/21/2025,Competition,Completed
+87,Prepare Lab Materials,1/2/2025,Lab Work,Completed
+88,Attend Math Consultation,3/24/2025,Mathematics Analysis,In Progress
+89,Take Mock Exam,10/15/2025,Certification Prep,Completed
+90,Clean Dataset,10/7/2025,Artificial Intelligence,Completed
+91,Draft Project Outline,8/9/2025,Group Project,Completed
+92,Write Lab Report,1/21/2025,Lab Work,Not Started
+93,Complete Weekly Homework,12/8/2025,Lecture Assignment,Completed
+94,Take Mock Exam,11/14/2025,Certification Prep,In Progress
+95,Complete Weekly Homework,4/1/2025,Lecture Assignment,Not Started
+96,Team Strategy Meeting,6/20/2025,Competition,Not Started
+97,Complete Coding Challenge,5/8/2025,Bootcamp Task,Completed
+98,Build Neural Network,1/20/2025,Artificial Intelligence,Not Started
+99,Complete Weekly Homework,8/24/2025,Lecture Assignment,Completed
+100,Complete Weekly Homework,1/13/2025,Lecture Assignment,In Progress
+101,Join Live Bootcamp Session,5/23/2025,Bootcamp Task,Not Started
+102,Write Lab Report,11/25/2025,Lab Work,In Progress
+103,Review Study Guide,1/15/2025,Certification Prep,Completed
+104,Conduct Experiment,10/25/2025,Lab Work,Canceled
+105,Prepare Lab Materials,2/25/2025,Lab Work,In Progress
+106,Coding Session with Team,8/12/2025,Group Project,In Progress
+107,Watch Certification Videos,7/17/2025,Certification Prep,Not Started
+108,Review Lecture Slides,1/23/2025,Lecture Assignment,In Progress
+109,Practice Presentation,10/3/2025,Competition,In Progress
+110,Review Lecture Slides,8/9/2025,Lecture Assignment,Completed
+111,Coding Session with Team,12/6/2025,Group Project,Not Started
+112,Write Lab Report,12/8/2025,Lab Work,Completed
+113,Complete Coding Challenge,6/1/2025,Bootcamp Task,In Progress
+114,Submit Reading Reflection,12/7/2025,Lecture Assignment,Canceled
+115,Prepare for Math Quiz,10/19/2025,Mathematics Analysis,Completed
+116,Watch Certification Videos,6/5/2025,Certification Prep,Completed
+117,Complete Coding Challenge,11/7/2025,Bootcamp Task,In Progress
+118,Upload Project to GitHub,8/15/2025,Personal Project,In Progress
+119,Take Mock Exam,3/28/2025,Certification Prep,In Progress
+120,Write Lab Report,2/17/2025,Lab Work,Not Started
+121,Review Lecture Slides,4/26/2025,Lecture Assignment,Not Started
+122,Solve Weekly Problem Set,1/24/2025,Mathematics Analysis,Completed
+123,Develop Portfolio Website,8/22/2025,Personal Project,Completed
+124,Organize Study Desk,12/23/2025,Miscellaneous,Completed
+125,Finish Bootcamp Module,3/17/2025,Bootcamp Task,In Progress
+126,Prepare Pitch Deck,8/6/2025,Competition,Completed
+127,Take Mock Exam,1/26/2025,Certification Prep,In Progress
+128,Build Neural Network,3/10/2025,Artificial Intelligence,Not Started
+129,Review Study Guide,8/15/2025,Certification Prep,In Progress
+130,Take Mock Exam,10/8/2025,Certification Prep,Completed
+131,Rewrite Notes,8/19/2025,Mathematics Analysis,Completed
+132,Review Lecture Slides,9/24/2025,Lecture Assignment,In Progress
+133,Review Lecture Slides,8/14/2025,Lecture Assignment,Completed
+134,Conduct Experiment,5/20/2025,Lab Work,Completed
+135,Watch Certification Videos,3/12/2025,Certification Prep,Completed
+136,Complete Coding Challenge,3/20/2025,Bootcamp Task,In Progress
+137,Build Neural Network,7/28/2025,Artificial Intelligence,Completed
+138,Upload Project to GitHub,2/1/2025,Personal Project,Completed
+139,Join Live Bootcamp Session,10/27/2025,Bootcamp Task,Canceled
+140,Practice Presentation,7/14/2025,Competition,Completed
+141,Coding Session with Team,7/19/2025,Group Project,Not Started
+142,Complete Coding Challenge,10/7/2025,Bootcamp Task,Not Started
+143,Submit Reading Reflection,4/23/2025,Lecture Assignment,Completed
+144,Develop Portfolio Website,7/19/2025,Personal Project,Completed
+145,Complete Coding Challenge,3/26/2025,Bootcamp Task,Not Started
+146,Prepare for Math Quiz,10/1/2025,Mathematics Analysis,Completed
+147,Complete Coding Challenge,10/16/2025,Bootcamp Task,In Progress
+148,Build Neural Network,3/11/2025,Artificial Intelligence,Not Started
+149,Solve Weekly Problem Set,5/14/2025,Mathematics Analysis,Completed
+150,Submit Reading Reflection,6/17/2025,Lecture Assignment,Completed
+151,Join Live Bootcamp Session,8/4/2025,Bootcamp Task,Completed
+152,Build Neural Network,1/10/2025,Artificial Intelligence,In Progress
+153,Finalize Prototype,4/25/2025,Competition,In Progress
+154,Prepare Pitch Deck,5/7/2025,Competition,Completed
+155,Practice Presentation,3/20/2025,Competition,Completed
+156,Develop Portfolio Website,10/16/2025,Personal Project,Canceled
+157,Refactor Project Code,7/8/2025,Personal Project,Completed
+158,Clear Email Inbox,2/28/2025,Miscellaneous,Not Started
+159,Attend Math Consultation,2/25/2025,Mathematics Analysis,In Progress
+160,Analyze Lab Results,7/23/2025,Lab Work,Canceled
+161,Write Assignment Report,10/31/2025,Lecture Assignment,In Progress
+162,Write Assignment Report,12/23/2025,Lecture Assignment,Not Started
+163,Organize Study Desk,10/17/2025,Miscellaneous,Not Started
+164,Create Project Timeline,12/5/2025,Group Project,Completed
+165,Review Study Guide,1/7/2025,Certification Prep,Not Started
+166,Develop Portfolio Website,8/10/2025,Personal Project,Canceled
+167,Design UI Mockups,8/11/2025,Personal Project,Completed
+168,Review Study Guide,11/12/2025,Certification Prep,Not Started
+169,Take Mock Exam,8/27/2025,Certification Prep,Completed
+170,Update Planner,6/15/2025,Miscellaneous,Not Started
+171,Hyperparameter Tuning,8/19/2025,Artificial Intelligence,Completed
+172,Upload Project to GitHub,6/22/2025,Personal Project,Completed
+173,Draft Project Outline,9/7/2025,Group Project,Completed
+174,Write Lab Report,5/24/2025,Lab Work,Not Started
+175,Prepare Lab Materials,9/22/2025,Lab Work,Canceled
+176,Clean Dataset,7/28/2025,Artificial Intelligence,In Progress
+177,Submit Reading Reflection,11/27/2025,Lecture Assignment,In Progress
+178,Develop Portfolio Website,2/17/2025,Personal Project,Completed
+179,Complete Coding Challenge,5/5/2025,Bootcamp Task,Completed
+180,Update Planner,8/31/2025,Miscellaneous,In Progress
+181,Create Project Timeline,10/9/2025,Group Project,Completed
+182,Refactor Project Code,6/6/2025,Personal Project,Completed
+183,Clean Dataset,6/11/2025,Artificial Intelligence,Completed
+184,Do Practice Test,4/9/2025,Certification Prep,Completed
+185,Refactor Project Code,10/29/2025,Personal Project,Canceled
+186,Review Study Guide,2/21/2025,Certification Prep,Not Started
+187,Conduct Experiment,7/4/2025,Lab Work,Completed
+188,Practice Presentation,3/6/2025,Competition,Completed
+189,Practice Presentation,5/30/2025,Competition,In Progress
+190,Rewrite Notes,2/22/2025,Mathematics Analysis,Not Started
+191,Update Planner,8/29/2025,Miscellaneous,Completed
+192,Draft Project Outline,1/27/2025,Group Project,Completed
+193,Develop Portfolio Website,2/3/2025,Personal Project,Completed
+194,Research AI Paper,11/19/2025,Artificial Intelligence,In Progress
+195,Study Calculus Chapter,10/16/2025,Mathematics Analysis,Canceled
+196,Clean Dataset,3/2/2025,Artificial Intelligence,In Progress
+197,Complete Coding Challenge,11/2/2025,Bootcamp Task,Not Started
+198,Submit Reading Reflection,8/19/2025,Lecture Assignment,Not Started
+199,Analyze Lab Results,6/6/2025,Lab Work,In Progress
+200,Practice Presentation,2/20/2025,Competition,Canceled
+201,Complete Weekly Homework,5/16/2025,Lecture Assignment,In Progress
+202,Study Calculus Chapter,3/30/2025,Mathematics Analysis,In Progress
+203,Solve Weekly Problem Set,7/29/2025,Mathematics Analysis,Completed
+204,Update Planner,5/30/2025,Miscellaneous,Completed
+205,Write Lab Report,12/26/2025,Lab Work,Not Started
+206,Clean Dataset,5/16/2025,Artificial Intelligence,Not Started
+207,Clear Email Inbox,4/12/2025,Miscellaneous,Completed
+208,Do Practice Test,11/28/2025,Certification Prep,Completed
+209,Conduct Experiment,2/6/2025,Lab Work,Completed
+210,Write Lab Report,8/13/2025,Lab Work,Completed
+211,Analyze Lab Results,5/20/2025,Lab Work,In Progress
+212,Upload Project to GitHub,2/11/2025,Personal Project,In Progress
+213,Complete Coding Challenge,6/15/2025,Bootcamp Task,In Progress
+214,Prepare Pitch Deck,4/28/2025,Competition,Canceled
+215,Clear Email Inbox,1/11/2025,Miscellaneous,Overdue
+216,Prepare Lab Materials,3/31/2025,Lab Work,Completed
+217,Refactor Project Code,4/3/2025,Personal Project,Overdue
+218,Complete Coding Challenge,9/9/2025,Bootcamp Task,Canceled
+219,Refactor Project Code,7/29/2025,Personal Project,Completed
+220,Clean Dataset,6/18/2025,Artificial Intelligence,Completed
+221,Refactor Project Code,12/6/2025,Personal Project,Canceled
+222,Watch Certification Videos,8/21/2025,Certification Prep,Completed
+223,Write Lab Report,3/1/2025,Lab Work,Canceled
+224,Complete Coding Challenge,1/1/2025,Bootcamp Task,In Progress
+225,Take Mock Exam,7/31/2025,Certification Prep,Completed
+226,Review Study Guide,11/15/2025,Certification Prep,In Progress
+227,Develop Portfolio Website,4/15/2025,Personal Project,Completed
+228,Attend Math Consultation,8/13/2025,Mathematics Analysis,Not Started
+229,Develop Portfolio Website,1/15/2025,Personal Project,Canceled
+230,Organize Study Desk,12/30/2025,Miscellaneous,Completed
+231,Watch Certification Videos,10/10/2025,Certification Prep,Completed
+232,Write Assignment Report,8/25/2025,Lecture Assignment,Canceled
+233,Rewrite Notes,5/30/2025,Mathematics Analysis,In Progress
+234,Analyze Lab Results,9/5/2025,Lab Work,Overdue
+235,Submit Reading Reflection,10/10/2025,Lecture Assignment,Completed
+236,Complete Weekly Homework,2/5/2025,Lecture Assignment,Completed
+237,Join Live Bootcamp Session,9/17/2025,Bootcamp Task,Completed
+238,Finalize Prototype,6/2/2025,Competition,Not Started
+239,Clear Email Inbox,9/8/2025,Miscellaneous,Not Started
+240,Upload Project to GitHub,6/26/2025,Personal Project,Completed
+241,Take Mock Exam,8/22/2025,Certification Prep,Not Started
+242,Complete Weekly Homework,10/20/2025,Lecture Assignment,Completed
+243,Finish Bootcamp Module,6/12/2025,Bootcamp Task,In Progress
+244,Join Live Bootcamp Session,12/6/2025,Bootcamp Task,Not Started
+245,Rewrite Notes,1/19/2025,Mathematics Analysis,Completed
+246,Update Planner,2/21/2025,Miscellaneous,Not Started
+247,Develop Portfolio Website,9/27/2025,Personal Project,Not Started
+248,Team Strategy Meeting,7/29/2025,Competition,Not Started
+249,Solve Weekly Problem Set,8/29/2025,Mathematics Analysis,Not Started
+250,Write Lab Report,11/16/2025,Lab Work,In Progress
+251,Hyperparameter Tuning,12/12/2025,Artificial Intelligence,Not Started
+252,Join Live Bootcamp Session,11/17/2025,Bootcamp Task,In Progress
+253,Develop Portfolio Website,11/13/2025,Personal Project,Completed
+254,Conduct Experiment,2/16/2025,Lab Work,Completed
+255,Train ML Model,8/16/2025,Artificial Intelligence,Completed
+256,Prepare Lab Materials,1/24/2025,Lab Work,Completed
+257,Finalize Prototype,7/3/2025,Competition,Completed
+258,Study Calculus Chapter,9/29/2025,Mathematics Analysis,Completed
+259,Study Calculus Chapter,3/31/2025,Mathematics Analysis,Completed
+260,Complete Coding Challenge,12/16/2025,Bootcamp Task,Completed
+261,Organize Study Desk,4/29/2025,Miscellaneous,Completed
+262,Analyze Lab Results,5/11/2025,Lab Work,In Progress
+263,Refactor Project Code,12/13/2025,Personal Project,In Progress
+264,Build Neural Network,6/26/2025,Artificial Intelligence,Overdue
+265,Analyze Lab Results,12/20/2025,Lab Work,Completed
+266,Conduct Experiment,7/16/2025,Lab Work,Not Started
+267,Clean Dataset,7/15/2025,Artificial Intelligence,In Progress
+268,Update Planner,12/25/2025,Miscellaneous,Completed
+269,Join Live Bootcamp Session,1/5/2025,Bootcamp Task,In Progress
+270,Practice Presentation,9/12/2025,Competition,Not Started
+271,Conduct Experiment,11/7/2025,Lab Work,Not Started
+272,Complete Weekly Homework,11/14/2025,Lecture Assignment,Completed
+273,Solve Weekly Problem Set,11/18/2025,Mathematics Analysis,In Progress
+274,Analyze Lab Results,1/18/2025,Lab Work,In Progress
+275,Solve Weekly Problem Set,6/1/2025,Mathematics Analysis,Completed
+276,Finish Bootcamp Module,4/13/2025,Bootcamp Task,Completed
+277,Review Study Guide,9/29/2025,Certification Prep,In Progress
+278,Conduct Experiment,5/12/2025,Lab Work,Not Started
+279,Refactor Project Code,6/23/2025,Personal Project,Not Started
+280,Develop Portfolio Website,3/14/2025,Personal Project,In Progress
+281,Submit Reading Reflection,10/13/2025,Lecture Assignment,Completed
+282,Finish Bootcamp Module,5/16/2025,Bootcamp Task,In Progress
+283,Refactor Project Code,12/11/2025,Personal Project,In Progress
+284,Analyze Lab Results,11/23/2025,Lab Work,Canceled
+285,Clean Dataset,8/30/2025,Artificial Intelligence,Completed
+286,Review Study Guide,11/9/2025,Certification Prep,Completed
+287,Build Neural Network,12/25/2025,Artificial Intelligence,Completed
+288,Finish Bootcamp Module,3/13/2025,Bootcamp Task,Completed
+289,Finalize Prototype,9/10/2025,Competition,Completed
+290,Complete Weekly Homework,7/18/2025,Lecture Assignment,Completed
+291,Take Mock Exam,10/28/2025,Certification Prep,In Progress
+292,Rewrite Notes,12/2/2025,Mathematics Analysis,Completed
+293,Upload Project to GitHub,5/24/2025,Personal Project,Completed
+294,Draft Project Outline,8/16/2025,Group Project,Completed
+295,Review Lecture Slides,2/20/2025,Lecture Assignment,Overdue
+296,Coding Session with Team,2/1/2025,Group Project,Completed
+297,Write Assignment Report,8/21/2025,Lecture Assignment,Completed
+298,Write Assignment Report,1/26/2025,Lecture Assignment,Not Started
+299,Complete Weekly Homework,10/17/2025,Lecture Assignment,Completed
+300,Do Practice Test,10/28/2025,Certification Prep,Completed
+301,Review Lecture Slides,3/17/2025,Lecture Assignment,Not Started
+302,Organize Study Desk,5/22/2025,Miscellaneous,Not Started
+303,Study Calculus Chapter,10/4/2025,Mathematics Analysis,Completed
+304,Solve Weekly Problem Set,12/5/2025,Mathematics Analysis,Not Started
+305,Solve Weekly Problem Set,7/3/2025,Mathematics Analysis,Not Started
+306,Review Lecture Slides,1/9/2025,Lecture Assignment,Completed
+307,Team Strategy Meeting,8/4/2025,Competition,In Progress
+308,Build Neural Network,8/18/2025,Artificial Intelligence,Not Started
+309,Watch Certification Videos,8/20/2025,Certification Prep,In Progress
+310,Organize Study Desk,12/4/2025,Miscellaneous,In Progress
+311,Develop Portfolio Website,2/1/2025,Personal Project,Overdue
+312,Join Live Bootcamp Session,12/18/2025,Bootcamp Task,Completed
+313,Develop Portfolio Website,2/11/2025,Personal Project,Completed
+314,Solve Weekly Problem Set,3/6/2025,Mathematics Analysis,Completed
+315,Clear Email Inbox,12/31/2025,Miscellaneous,Completed
+316,Clear Email Inbox,5/31/2025,Miscellaneous,Completed
+317,Update Planner,2/20/2025,Miscellaneous,Not Started
+318,Research AI Paper,4/21/2025,Artificial Intelligence,Completed
+319,Submit Reading Reflection,6/23/2025,Lecture Assignment,Not Started
+320,Join Live Bootcamp Session,2/18/2025,Bootcamp Task,Completed
+321,Coding Session with Team,7/11/2025,Group Project,Canceled
+322,Develop Portfolio Website,2/16/2025,Personal Project,Not Started
+323,Build Neural Network,2/19/2025,Artificial Intelligence,In Progress
+324,Draft Project Outline,10/12/2025,Group Project,Completed
+325,Review Study Guide,12/10/2025,Certification Prep,Completed
+326,Create Project Timeline,1/27/2025,Group Project,Canceled
+327,Update Planner,6/30/2025,Miscellaneous,Completed
+328,Do Practice Test,3/21/2025,Certification Prep,In Progress
+329,Write Assignment Report,6/29/2025,Lecture Assignment,Not Started
+330,Team Brainstorming,5/23/2025,Group Project,In Progress
+331,Complete Coding Challenge,11/15/2025,Bootcamp Task,In Progress
+332,Watch Certification Videos,11/8/2025,Certification Prep,Not Started
+333,Prepare Lab Materials,4/3/2025,Lab Work,Completed
+334,Write Lab Report,6/29/2025,Lab Work,Completed
+335,Prepare for Math Quiz,12/3/2025,Mathematics Analysis,Completed
+336,Solve Weekly Problem Set,2/16/2025,Mathematics Analysis,In Progress
+337,Submit Reading Reflection,8/3/2025,Lecture Assignment,Completed
+338,Attend Math Consultation,6/9/2025,Mathematics Analysis,In Progress
+339,Clear Email Inbox,2/13/2025,Miscellaneous,Not Started
+340,Study Calculus Chapter,11/13/2025,Mathematics Analysis,Completed
+341,Hyperparameter Tuning,8/15/2025,Artificial Intelligence,In Progress
+342,Upload Project to GitHub,8/1/2025,Personal Project,Completed
+343,Watch Certification Videos,6/26/2025,Certification Prep,Completed
+344,Analyze Lab Results,9/27/2025,Lab Work,In Progress
+345,Team Strategy Meeting,7/22/2025,Competition,Overdue
+346,Prepare Pitch Deck,4/15/2025,Competition,Completed
+347,Complete Weekly Homework,5/11/2025,Lecture Assignment,Completed
+348,Train ML Model,9/12/2025,Artificial Intelligence,In Progress
+349,Study Calculus Chapter,7/14/2025,Mathematics Analysis,In Progress
+350,Review Lecture Slides,2/6/2025,Lecture Assignment,Completed
+351,Submit Competition Entry,1/10/2025,Competition,Completed
+352,Hyperparameter Tuning,10/22/2025,Artificial Intelligence,Completed
+353,Complete Coding Challenge,11/24/2025,Bootcamp Task,Completed
+354,Build Neural Network,1/11/2025,Artificial Intelligence,Canceled
+355,Prepare for Math Quiz,8/24/2025,Mathematics Analysis,Not Started
+356,Team Brainstorming,8/12/2025,Group Project,Not Started
+357,Submit Reading Reflection,10/29/2025,Lecture Assignment,Completed
+358,Build Neural Network,6/8/2025,Artificial Intelligence,In Progress
+359,Review Lecture Slides,3/28/2025,Lecture Assignment,Completed
+360,Research AI Paper,9/19/2025,Artificial Intelligence,Completed
+361,Coding Session with Team,11/27/2025,Group Project,Not Started
+362,Write Assignment Report,3/16/2025,Lecture Assignment,Completed
+363,Prepare for Math Quiz,3/20/2025,Mathematics Analysis,Not Started
+364,Clean Dataset,11/18/2025,Artificial Intelligence,In Progress
+365,Clear Email Inbox,8/18/2025,Miscellaneous,In Progress
+366,Clear Email Inbox,11/22/2025,Miscellaneous,Overdue
+367,Coding Session with Team,3/19/2025,Group Project,Completed
+368,Upload Project to GitHub,11/20/2025,Personal Project,Completed
+369,Prepare Lab Materials,6/30/2025,Lab Work,In Progress
+370,Analyze Lab Results,8/20/2025,Lab Work,Completed
+371,Coding Session with Team,2/9/2025,Group Project,In Progress
+372,Research AI Paper,11/1/2025,Artificial Intelligence,In Progress
+373,Develop Portfolio Website,8/19/2025,Personal Project,Not Started
+374,Clear Email Inbox,4/7/2025,Miscellaneous,Completed
+375,Design UI Mockups,2/1/2025,Personal Project,Completed
+376,Team Brainstorming,9/16/2025,Group Project,In Progress
+377,Team Strategy Meeting,12/29/2025,Competition,Completed
+378,Design UI Mockups,7/6/2025,Personal Project,Completed
+379,Analyze Lab Results,7/29/2025,Lab Work,Not Started
+380,Organize Study Desk,11/20/2025,Miscellaneous,In Progress
+381,Hyperparameter Tuning,2/18/2025,Artificial Intelligence,In Progress
+382,Join Live Bootcamp Session,5/10/2025,Bootcamp Task,In Progress
+383,Organize Study Desk,6/20/2025,Miscellaneous,Completed
+384,Attend Math Consultation,6/8/2025,Mathematics Analysis,Canceled
+385,Finish Bootcamp Module,11/1/2025,Bootcamp Task,In Progress
+386,Hyperparameter Tuning,10/14/2025,Artificial Intelligence,Completed
+387,Draft Project Outline,12/10/2025,Group Project,In Progress
+388,Watch Certification Videos,11/27/2025,Certification Prep,In Progress
+389,Review Study Guide,1/10/2025,Certification Prep,Completed
+390,Study Calculus Chapter,6/24/2025,Mathematics Analysis,Canceled
+391,Design UI Mockups,4/26/2025,Personal Project,Overdue
+392,Solve Weekly Problem Set,6/1/2025,Mathematics Analysis,Not Started
+393,Research AI Paper,10/4/2025,Artificial Intelligence,Not Started
+394,Watch Certification Videos,12/5/2025,Certification Prep,Completed
+395,Organize Study Desk,11/2/2025,Miscellaneous,Completed
+396,Study Calculus Chapter,12/21/2025,Mathematics Analysis,Not Started
+397,Rewrite Notes,1/23/2025,Mathematics Analysis,Completed
+398,Submit Reading Reflection,11/9/2025,Lecture Assignment,Completed
+399,Design UI Mockups,10/1/2025,Personal Project,Completed
+400,Design UI Mockups,7/8/2025,Personal Project,In Progress
+401,Update Planner,8/25/2025,Miscellaneous,Not Started
+402,Complete Coding Challenge,9/28/2025,Bootcamp Task,Completed
+403,Study Calculus Chapter,11/6/2025,Mathematics Analysis,Completed
+404,Prepare Lab Materials,11/25/2025,Lab Work,In Progress
+405,Team Brainstorming,12/31/2025,Group Project,Not Started
+406,Hyperparameter Tuning,2/12/2025,Artificial Intelligence,Not Started
+407,Analyze Lab Results,9/20/2025,Lab Work,Completed
+408,Finish Bootcamp Module,4/24/2025,Bootcamp Task,Not Started
+409,Team Brainstorming,8/1/2025,Group Project,Completed
+410,Review Study Guide,5/1/2025,Certification Prep,Completed
+411,Hyperparameter Tuning,4/25/2025,Artificial Intelligence,Completed
+412,Hyperparameter Tuning,3/16/2025,Artificial Intelligence,Completed
+413,Analyze Lab Results,12/23/2025,Lab Work,Not Started
+414,Upload Project to GitHub,11/12/2025,Personal Project,Completed
+415,Train ML Model,5/12/2025,Artificial Intelligence,Completed
+416,Prepare for Math Quiz,11/8/2025,Mathematics Analysis,In Progress
+417,Hyperparameter Tuning,5/2/2025,Artificial Intelligence,Completed
+418,Team Strategy Meeting,8/3/2025,Competition,In Progress
+419,Update Planner,2/2/2025,Miscellaneous,Completed
+420,Develop Portfolio Website,11/20/2025,Personal Project,In Progress
+421,Complete Weekly Homework,5/30/2025,Lecture Assignment,Completed
+422,Update Planner,5/4/2025,Miscellaneous,In Progress
+423,Solve Weekly Problem Set,9/26/2025,Mathematics Analysis,Canceled
+424,Research AI Paper,10/6/2025,Artificial Intelligence,In Progress
+425,Watch Certification Videos,7/19/2025,Certification Prep,Not Started
+426,Submit Competition Entry,7/11/2025,Competition,Completed
+427,Finalize Prototype,2/4/2025,Competition,Completed
+428,Research AI Paper,6/20/2025,Artificial Intelligence,Completed
+429,Coding Session with Team,11/26/2025,Group Project,Completed
+430,Upload Project to GitHub,11/20/2025,Personal Project,Completed
+431,Solve Weekly Problem Set,8/23/2025,Mathematics Analysis,Completed
+432,Write Assignment Report,4/13/2025,Lecture Assignment,Not Started
+433,Coding Session with Team,9/21/2025,Group Project,Completed
+434,Take Mock Exam,5/10/2025,Certification Prep,Completed
+435,Review Lecture Slides,7/2/2025,Lecture Assignment,Not Started
+436,Finalize Prototype,5/20/2025,Competition,Completed
+437,Create Project Timeline,7/24/2025,Group Project,In Progress
+438,Join Live Bootcamp Session,4/6/2025,Bootcamp Task,In Progress
+439,Refactor Project Code,9/23/2025,Personal Project,Completed
+440,Build Neural Network,2/10/2025,Artificial Intelligence,Completed
+441,Prepare for Math Quiz,5/31/2025,Mathematics Analysis,Completed
+442,Hyperparameter Tuning,12/5/2025,Artificial Intelligence,Completed
+443,Upload Project to GitHub,3/27/2025,Personal Project,In Progress
+444,Create Project Timeline,1/22/2025,Group Project,In Progress
+445,Create Project Timeline,5/21/2025,Group Project,In Progress
+446,Prepare Pitch Deck,12/10/2025,Competition,In Progress
+447,Draft Project Outline,1/16/2025,Group Project,Completed
+448,Clear Email Inbox,8/13/2025,Miscellaneous,Completed
+449,Clean Dataset,11/27/2025,Artificial Intelligence,Completed
+450,Complete Coding Challenge,1/17/2025,Bootcamp Task,In Progress
+451,Refactor Project Code,7/10/2025,Personal Project,Completed
+452,Research AI Paper,3/12/2025,Artificial Intelligence,In Progress
+453,Join Live Bootcamp Session,11/29/2025,Bootcamp Task,Completed
+454,Train ML Model,4/6/2025,Artificial Intelligence,In Progress
+455,Complete Coding Challenge,3/2/2025,Bootcamp Task,Completed
+456,Analyze Lab Results,4/20/2025,Lab Work,Overdue
+457,Analyze Lab Results,4/13/2025,Lab Work,Completed
+458,Build Neural Network,3/30/2025,Artificial Intelligence,Not Started
+459,Develop Portfolio Website,12/16/2025,Personal Project,Canceled
+460,Coding Session with Team,12/30/2025,Group Project,Completed
+461,Review Study Guide,6/3/2025,Certification Prep,Not Started
+462,Attend Math Consultation,9/18/2025,Mathematics Analysis,Completed
+463,Complete Weekly Homework,5/2/2025,Lecture Assignment,Not Started
+464,Finalize Prototype,10/11/2025,Competition,In Progress
+465,Design UI Mockups,11/10/2025,Personal Project,Not Started
+466,Hyperparameter Tuning,7/23/2025,Artificial Intelligence,Overdue
+467,Upload Project to GitHub,7/29/2025,Personal Project,Not Started
+468,Clean Dataset,6/12/2025,Artificial Intelligence,In Progress
+469,Upload Project to GitHub,12/15/2025,Personal Project,In Progress
+470,Prepare for Math Quiz,11/24/2025,Mathematics Analysis,In Progress
+471,Rewrite Notes,9/15/2025,Mathematics Analysis,Not Started
+472,Prepare Pitch Deck,9/23/2025,Competition,Completed
+473,Study Calculus Chapter,6/15/2025,Mathematics Analysis,Not Started
+474,Review Lecture Slides,9/23/2025,Lecture Assignment,Not Started
+475,Hyperparameter Tuning,4/11/2025,Artificial Intelligence,In Progress
+476,Review Study Guide,3/6/2025,Certification Prep,In Progress
+477,Clear Email Inbox,2/17/2025,Miscellaneous,In Progress
+478,Prepare for Math Quiz,10/25/2025,Mathematics Analysis,Completed
+479,Clear Email Inbox,11/6/2025,Miscellaneous,Completed
+480,Organize Study Desk,1/15/2025,Miscellaneous,Completed
+481,Update Planner,11/30/2025,Miscellaneous,Completed
+482,Update Planner,11/13/2025,Miscellaneous,In Progress
+483,Refactor Project Code,11/25/2025,Personal Project,Canceled
+484,Design UI Mockups,12/17/2025,Personal Project,Completed
+485,Develop Portfolio Website,12/19/2025,Personal Project,Completed
+486,Upload Project to GitHub,9/5/2025,Personal Project,Completed
+487,Draft Project Outline,6/10/2025,Group Project,Not Started
+488,Coding Session with Team,7/24/2025,Group Project,Completed
+489,Team Brainstorming,6/13/2025,Group Project,Completed
+490,Hyperparameter Tuning,8/19/2025,Artificial Intelligence,Completed
+491,Train ML Model,5/29/2025,Artificial Intelligence,Canceled
+492,Update Planner,5/8/2025,Miscellaneous,Canceled
+493,Attend Math Consultation,10/23/2025,Mathematics Analysis,In Progress
+494,Complete Weekly Homework,9/13/2025,Lecture Assignment,Overdue
+495,Upload Project to GitHub,6/7/2025,Personal Project,In Progress
+496,Build Neural Network,9/16/2025,Artificial Intelligence,Completed
+497,Complete Weekly Homework,10/26/2025,Lecture Assignment,Completed
+498,Finalize Prototype,9/11/2025,Competition,In Progress
+499,Refactor Project Code,10/2/2025,Personal Project,Completed
+500,Build Neural Network,3/10/2025,Artificial Intelligence,Not Started
+501,Create Project Timeline,7/7/2025,Group Project,Completed
+502,Practice Presentation,10/15/2025,Competition,Completed
+503,Review Study Guide,2/7/2025,Certification Prep,Completed
+504,Refactor Project Code,11/16/2025,Personal Project,In Progress
+505,Clean Dataset,2/19/2025,Artificial Intelligence,Completed
+506,Coding Session with Team,3/15/2025,Group Project,Completed
+507,Take Mock Exam,9/14/2025,Certification Prep,Completed
+508,Team Strategy Meeting,6/20/2025,Competition,Not Started
+509,Take Mock Exam,3/18/2025,Certification Prep,In Progress
+510,Do Practice Test,6/17/2025,Certification Prep,Not Started
+511,Draft Project Outline,7/21/2025,Group Project,Overdue
+512,Write Lab Report,9/17/2025,Lab Work,Not Started
+513,Take Mock Exam,12/29/2025,Certification Prep,In Progress
+514,Develop Portfolio Website,7/8/2025,Personal Project,Completed
+515,Build Neural Network,10/26/2025,Artificial Intelligence,Completed
+516,Practice Presentation,8/31/2025,Competition,Completed
+517,Clear Email Inbox,4/27/2025,Miscellaneous,In Progress
+518,Update Planner,3/29/2025,Miscellaneous,In Progress
+519,Update Planner,3/17/2025,Miscellaneous,Not Started
+520,Write Assignment Report,10/21/2025,Lecture Assignment,Canceled
+521,Clean Dataset,1/10/2025,Artificial Intelligence,Completed
+522,Finish Bootcamp Module,7/31/2025,Bootcamp Task,In Progress
+523,Complete Coding Challenge,11/10/2025,Bootcamp Task,Not Started
+524,Team Strategy Meeting,9/23/2025,Competition,Completed
+525,Create Project Timeline,9/27/2025,Group Project,Completed
+526,Rewrite Notes,9/30/2025,Mathematics Analysis,Completed
+527,Coding Session with Team,11/9/2025,Group Project,In Progress
+528,Review Lecture Slides,10/13/2025,Lecture Assignment,Completed
+529,Write Lab Report,12/27/2025,Lab Work,Completed
+530,Refactor Project Code,9/3/2025,Personal Project,Completed
+531,Write Lab Report,3/4/2025,Lab Work,In Progress
+532,Take Mock Exam,7/22/2025,Certification Prep,Not Started
+533,Attend Math Consultation,1/22/2025,Mathematics Analysis,Completed
+534,Hyperparameter Tuning,8/15/2025,Artificial Intelligence,In Progress
+535,Design UI Mockups,4/14/2025,Personal Project,Not Started
+536,Write Lab Report,3/12/2025,Lab Work,Completed
+537,Organize Study Desk,5/5/2025,Miscellaneous,Completed
+538,Do Practice Test,11/23/2025,Certification Prep,Completed
+539,Build Neural Network,6/19/2025,Artificial Intelligence,In Progress
+540,Clean Dataset,1/3/2025,Artificial Intelligence,Canceled
+541,Rewrite Notes,12/1/2025,Mathematics Analysis,Not Started
+542,Upload Project to GitHub,11/30/2025,Personal Project,Completed
+543,Write Lab Report,5/27/2025,Lab Work,In Progress
+544,Research AI Paper,4/29/2025,Artificial Intelligence,In Progress
+545,Team Strategy Meeting,8/2/2025,Competition,Not Started
+546,Solve Weekly Problem Set,7/23/2025,Mathematics Analysis,Not Started
+547,Attend Math Consultation,1/20/2025,Mathematics Analysis,Completed
+548,Clear Email Inbox,2/24/2025,Miscellaneous,Not Started
+549,Coding Session with Team,8/21/2025,Group Project,Overdue
+550,Take Mock Exam,3/10/2025,Certification Prep,Not Started
+551,Refactor Project Code,4/9/2025,Personal Project,Not Started
+552,Draft Project Outline,8/23/2025,Group Project,In Progress
+553,Solve Weekly Problem Set,6/22/2025,Mathematics Analysis,Not Started
+554,Clear Email Inbox,4/9/2025,Miscellaneous,Completed
+555,Join Live Bootcamp Session,9/21/2025,Bootcamp Task,Completed
+556,Complete Coding Challenge,2/18/2025,Bootcamp Task,Completed
+557,Rewrite Notes,6/15/2025,Mathematics Analysis,Not Started
+558,Finalize Prototype,7/16/2025,Competition,Completed
+559,Write Lab Report,6/4/2025,Lab Work,In Progress
+560,Organize Study Desk,5/14/2025,Miscellaneous,In Progress
+561,Write Assignment Report,12/8/2025,Lecture Assignment,Completed
+562,Conduct Experiment,7/27/2025,Lab Work,In Progress
+563,Prepare Lab Materials,11/24/2025,Lab Work,Not Started
+564,Write Lab Report,11/11/2025,Lab Work,Completed
+565,Rewrite Notes,3/20/2025,Mathematics Analysis,Completed
+566,Update Planner,8/1/2025,Miscellaneous,In Progress
+567,Design UI Mockups,5/7/2025,Personal Project,In Progress
+568,Organize Study Desk,9/27/2025,Miscellaneous,Completed
+569,Team Brainstorming,10/16/2025,Group Project,Completed
+570,Do Practice Test,10/21/2025,Certification Prep,In Progress
+571,Attend Math Consultation,9/24/2025,Mathematics Analysis,Completed
+572,Submit Reading Reflection,2/16/2025,Lecture Assignment,Not Started
+573,Develop Portfolio Website,8/21/2025,Personal Project,Completed
+574,Join Live Bootcamp Session,10/16/2025,Bootcamp Task,Completed
+575,Refactor Project Code,1/12/2025,Personal Project,Completed
+576,Team Strategy Meeting,10/24/2025,Competition,Completed
+577,Join Live Bootcamp Session,12/25/2025,Bootcamp Task,Completed
+578,Prepare Pitch Deck,8/30/2025,Competition,Completed
+579,Finish Bootcamp Module,3/11/2025,Bootcamp Task,Not Started
+580,Join Live Bootcamp Session,7/15/2025,Bootcamp Task,Completed
+581,Join Live Bootcamp Session,2/11/2025,Bootcamp Task,In Progress
+582,Do Practice Test,12/1/2025,Certification Prep,Not Started
+583,Clean Dataset,10/3/2025,Artificial Intelligence,Completed
+584,Study Calculus Chapter,1/2/2025,Mathematics Analysis,In Progress
+585,Analyze Lab Results,12/11/2025,Lab Work,In Progress
+586,Complete Coding Challenge,7/14/2025,Bootcamp Task,Not Started
+587,Submit Reading Reflection,6/27/2025,Lecture Assignment,Completed
+588,Write Assignment Report,1/17/2025,Lecture Assignment,Not Started
+589,Complete Coding Challenge,1/9/2025,Bootcamp Task,Completed
+590,Train ML Model,11/1/2025,Artificial Intelligence,Completed
+591,Clear Email Inbox,12/27/2025,Miscellaneous,Not Started
+592,Write Assignment Report,7/25/2025,Lecture Assignment,Completed
+593,Do Practice Test,1/29/2025,Certification Prep,Completed
+594,Conduct Experiment,10/22/2025,Lab Work,Completed
+595,Clear Email Inbox,6/14/2025,Miscellaneous,Completed
+596,Prepare for Math Quiz,4/24/2025,Mathematics Analysis,Completed
+597,Prepare Lab Materials,10/13/2025,Lab Work,Canceled
+598,Rewrite Notes,10/12/2025,Mathematics Analysis,In Progress
+599,Create Project Timeline,9/26/2025,Group Project,Completed
+600,Join Live Bootcamp Session,3/18/2025,Bootcamp Task,Completed
+601,Prepare for Math Quiz,8/31/2025,Mathematics Analysis,Completed
+602,Review Lecture Slides,12/29/2025,Lecture Assignment,Completed
+603,Develop Portfolio Website,10/15/2025,Personal Project,Completed
+604,Complete Coding Challenge,9/29/2025,Bootcamp Task,Completed
+605,Review Lecture Slides,4/15/2025,Lecture Assignment,Completed
+606,Build Neural Network,7/9/2025,Artificial Intelligence,Completed
+607,Write Assignment Report,5/18/2025,Lecture Assignment,Completed
+608,Clear Email Inbox,1/21/2025,Miscellaneous,Not Started
+609,Complete Weekly Homework,9/3/2025,Lecture Assignment,Completed
+610,Coding Session with Team,1/8/2025,Group Project,Completed
+611,Write Assignment Report,9/3/2025,Lecture Assignment,Not Started
+612,Clear Email Inbox,4/15/2025,Miscellaneous,Completed
+613,Review Lecture Slides,5/25/2025,Lecture Assignment,Completed
+614,Review Study Guide,6/7/2025,Certification Prep,Completed
+615,Take Mock Exam,8/27/2025,Certification Prep,Completed
+616,Refactor Project Code,4/15/2025,Personal Project,Completed
+617,Finish Bootcamp Module,10/16/2025,Bootcamp Task,Not Started
+618,Solve Weekly Problem Set,5/14/2025,Mathematics Analysis,In Progress
+619,Clear Email Inbox,8/2/2025,Miscellaneous,Completed
+620,Review Lecture Slides,4/28/2025,Lecture Assignment,Completed
+621,Submit Reading Reflection,10/9/2025,Lecture Assignment,In Progress
+622,Coding Session with Team,9/8/2025,Group Project,Canceled
+623,Upload Project to GitHub,3/28/2025,Personal Project,In Progress
+624,Draft Project Outline,3/13/2025,Group Project,In Progress
+625,Design UI Mockups,10/5/2025,Personal Project,Overdue
+626,Practice Presentation,1/18/2025,Competition,Not Started
+627,Train ML Model,1/4/2025,Artificial Intelligence,Completed
+628,Write Assignment Report,12/29/2025,Lecture Assignment,Completed
+629,Submit Reading Reflection,7/11/2025,Lecture Assignment,Completed
+630,Update Planner,12/4/2025,Miscellaneous,In Progress
+631,Practice Presentation,10/10/2025,Competition,Completed
+632,Practice Presentation,5/21/2025,Competition,In Progress
+633,Prepare Lab Materials,9/15/2025,Lab Work,Not Started
+634,Finish Bootcamp Module,2/24/2025,Bootcamp Task,Not Started
+635,Do Practice Test,5/4/2025,Certification Prep,Completed
+636,Review Study Guide,7/1/2025,Certification Prep,Completed
+637,Finish Bootcamp Module,7/11/2025,Bootcamp Task,Canceled
+638,Design UI Mockups,12/23/2025,Personal Project,Completed
+639,Train ML Model,2/17/2025,Artificial Intelligence,Completed
+640,Complete Coding Challenge,9/1/2025,Bootcamp Task,Completed
+641,Team Strategy Meeting,2/12/2025,Competition,In Progress
+642,Complete Coding Challenge,6/19/2025,Bootcamp Task,In Progress
+643,Research AI Paper,1/22/2025,Artificial Intelligence,Completed
+644,Update Planner,5/19/2025,Miscellaneous,Completed
+645,Hyperparameter Tuning,10/6/2025,Artificial Intelligence,In Progress
+646,Team Strategy Meeting,6/11/2025,Competition,Completed
+647,Complete Weekly Homework,12/31/2025,Lecture Assignment,Not Started
+648,Hyperparameter Tuning,3/25/2025,Artificial Intelligence,In Progress
+649,Update Planner,12/13/2025,Miscellaneous,Not Started
+650,Create Project Timeline,3/13/2025,Group Project,Not Started
