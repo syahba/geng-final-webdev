@@ -104,7 +104,7 @@ div {
 
 .menu-item .icon {
   margin-right: 15px;
-  font-size: 1.25rem;
+  font-size: var(--heading-5);
 }
 
 .menu-item:hover {
@@ -255,13 +255,14 @@ div {
 
 #progress-percent {
   font-family: 'Mochiy Pop One', sans-serif;
-  font-size: 2rem;
-  color: var(--primary);
+  font-size: var(--heading-2);
+  color: var(--neutral);
   line-height: 1;
+  margin-bottom: .5rem;
 }
 
 .progress-text .label {
-  font-size: 0.75rem;
+  font-size: var(--caption);
   color: var(--disabled);
   font-weight: 600;
   margin-top: 2px;
@@ -307,8 +308,7 @@ div {
 .legend-item {
   display: flex;
   align-items: center;
-  font-size: 0.85rem;
-  font-weight: 600;
+  font-size: var(--caption);
   color: var(--neutral);
   white-space: nowrap;
 }
@@ -340,7 +340,7 @@ div {
   align-items: center;
   font-family: 'Montserrat', sans-serif;
   font-weight: 700;
-  font-size: 1.1rem;
+  font-size: var(--paragraph);
   margin-bottom: 20px;
 }
 
@@ -368,9 +368,8 @@ div {
 }
 
 .calendar-weekday {
-  font-size: 0.8rem;
-  color: var(--disabled);
-  font-weight: 700;
+  font-size: var(--paragraph);
+  color: var(--primary);
   margin-bottom: 10px;
 }
 
@@ -381,7 +380,7 @@ div {
   align-items: center;
   justify-content: center;
   border-radius: 50%;
-  font-size: 0.9rem;
+  font-size: var(--paragraph);
   font-weight: 600;
   cursor: pointer;
   margin: 0 auto;
@@ -456,12 +455,12 @@ div {
 }
 
 .event-month {
-  font-size: 0.6rem;
+  font-size: var(--caption);
   text-transform: uppercase;
 }
 
 .event-day {
-  font-size: 1.1rem;
+  font-size: var(--paragraph);
   line-height: 1;
 }
 
@@ -489,18 +488,18 @@ div {
   background-color: var(--primary-lighter);
   padding: 20px;
   margin-bottom: 16px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
   color: var(--neutral);
+  border-radius: 20px;
 }
 
 .task-item.priority {
-  background-color: var(--primary);
-  color: var(--white);
+  background-color: var(--secondary-light);
 }
 
 .task-item-content {
   font-weight: 700;
-  font-size: 1.05rem;
+  font-size: var(--paragraph);
   margin-bottom: 12px;
 }
 
@@ -508,23 +507,22 @@ div {
   display: flex;
   flex-wrap: wrap;
   gap: 20px;
-  font-size: 0.85rem;
+  font-size: var(--paragraph);
   color: var(--neutral);
-  font-weight: 500;
 }
 
 .category-badge {
   padding: 4px 10px;
   border-radius: 6px;
   font-weight: 700;
-  font-size: 0.75rem;
+  font-size: var(--caption);
 }
 
 .priority-indicator {
   padding: 4px 10px;
   border-radius: 6px;
   font-weight: 700;
-  font-size: 0.75rem;
+  font-size: var(--caption);
 }
 
 /* --- Responsiveness --- */
@@ -574,7 +572,7 @@ div {
 
   .menu-item .icon {
     margin: 0;
-    font-size: 1.5rem;
+    font-size: var(--heading-4);
   }
 
   .main-content {
